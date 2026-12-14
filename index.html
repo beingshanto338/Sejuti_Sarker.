@@ -1,0 +1,90 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Happy Birthday, Dear Sister</title>
+  <link href="https://fonts.googleapis.com/css2?family=Great+Vibes&family=Playfair+Display:ital,wght@0,600;1,500&family=Poppins:wght@300;400;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body class="locked">
+  <canvas id="confetti" aria-hidden="true"></canvas>
+  <div id="balloons" aria-hidden="true"></div>
+
+  <!-- Opening screen: three taps open the gift -->
+  <div id="intro">
+    <p class="intro-small">A little surprise is waiting for you</p>
+    <button id="openBtn" aria-label="Open your surprise">
+      <span class="gift"><i class="lid"></i><i class="bow"></i><i class="box"></i></span>
+      <span class="tap" id="tapText">Tap the gift 3 times</span>
+    </button>
+    <div class="question">
+      <p class="intro-small">Are you ready for your birthday surprise?</p>
+      <div class="answers"><button class="btn" id="yes">Yes!</button><button class="btn ghost" id="no">No</button></div>
+    </div>
+  </div>
+
+  <main>
+    <section class="hero">
+      <div class="frame"><img src="images/photo1.jpg" alt="Birthday girl smiling in a maroon dress"></div>
+      <div class="hero-text">
+        <p class="date">15 December</p>
+        <h1><span>Happy Birthday</span><em id="name">My Dear Sister</em></h1>
+        <p class="sub">Today the world celebrates the day you arrived, and I celebrate having you in my life.</p>
+        <a class="btn" href="#letter">You have a message</a>
+      </div>
+    </section>
+
+    <section class="game">
+      <h2>Pop the balloons</h2>
+      <p>Each balloon is hiding a wish for you. <b id="count">0 / 6</b></p>
+      <div id="popArea"></div>
+      <p id="wish" aria-live="polite">Tap a balloon</p>
+    </section>
+
+    <section class="memories">
+      <h2>Every version of you is lovely</h2>
+      <p class="hint">Tap a photo to flip it</p>
+      <div class="gallery">
+        <figure tabindex="0" role="button"><div class="card"><div class="front"><img src="images/photo2.jpg" alt="In a black and gold saree before a starry night painting"><figcaption>Brighter than a starry night</figcaption></div><div class="back">You can turn a simple day into a painting.</div></div></figure>
+        <figure tabindex="0" role="button"><div class="card"><div class="front"><img src="images/photo3.jpg" alt="Holding a clear umbrella in the snow"><figcaption>My little snow princess</figcaption></div><div class="back">Stay as calm and magical as the first snow.</div></div></figure>
+        <figure tabindex="0" role="button"><div class="card"><div class="front"><img src="images/photo4.jpg" alt="Sitting in a blue dress among green trees"><figcaption>That sweetest smile</figcaption></div><div class="back">Never let anyone take this smile away.</div></div></figure>
+      </div>
+    </section>
+
+    <section class="cake-area">
+      <h2>Make a wish</h2>
+      <p id="wishText">Close your eyes, make a wish, then tap each flame to blow it out.</p>
+      <div id="cake">
+        <span class="candles"><button aria-label="Blow out candle 1"></button><button aria-label="Blow out candle 2"></button><button aria-label="Blow out candle 3"></button></span>
+        <span class="tier top"></span><span class="tier bottom"></span><span class="plate"></span>
+      </div>
+      <button class="btn" id="relight" hidden>Light them again</button>
+    </section>
+
+    <section id="letter">
+      <h2>A message for you</h2>
+      <button id="envelope" aria-haspopup="dialog">
+        <span class="flap"></span><span class="seal">&#10084;</span>
+      </button>
+      <p>Tap the envelope</p>
+    </section>
+
+    <section>
+      <h2>One last thing</h2>
+      <button class="btn" id="finale">Press for fireworks</button>
+      <p id="finalText" hidden>Happy Birthday! You are loved more than you know.</p>
+    </section>
+
+    <footer>Made with love, only for you</footer>
+  </main>
+
+  <dialog id="box">
+    <button id="closeBtn" aria-label="Close message">&times;</button>
+    <h3>My Dearest Sister,</h3>
+    <div id="msg"></div>
+  </dialog>
+
+  <script src="script.js"></script>
+</body>
+</html>
