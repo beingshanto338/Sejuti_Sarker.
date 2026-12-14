@@ -1,5 +1,5 @@
 /* ===== CHANGE THESE ===== */
-const SISTER_NAME = "My Dear Sister";   // write her name here
+const SISTER_NAME = "Sejuti!!";   // write her name here
 const MESSAGE = [
   "You are my dearest, cutest sister, a sister from another mother. We may not share the same blood, but you hold a place in my heart that no one else can take.",
   "May God fulfil every wish of yours. May your days be full of laughter, your heart full of peace, and your dreams bigger than the sky.",
